@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "html": "entry-1.html",
+      "width": 1600,
+      "height": 1200,
+      "scale": 2,
+      "detail": "entry-1-detail.html",
+      "detail_width": 1600,
+      "detail_height": 2130,
+      "title": "Nutmeg Aerial Media: website + full brand kit",
+      "description": "Made for Nutmeg Aerial Media: a working one-page website, refined drone logo set, business card, 5 in round decal, 11.5 x 3 in bumper sticker and T-shirt art in charcoal, slate and a nutmeg accent, in Archivo Expanded and Inter. Quote form above the fold, desktop and mobile layouts, built from standard Elementor widgets. Aerial scenes are illustrated placeholders for your photos; send me your purchased logo and I will drop it into every piece. Images 2 to 8 show each piece at full size. On award: Elementor template (.json) with HTML/CSS source, logos as SVG, PDF, PNG and Adobe Illustrator .ai, print-ready PDFs, font list. Unlimited revisions, any change (colour, font, layout, text) delivered within a few hours: rate or comment and I will revise. {{LIVE_URL}} {{REPO_URL}}",
+      "pdf": false,
+      "more": [
+        "pages/02-website-desktop.png",
+        "pages/03-website-mobile.png",
+        "pages/04-business-card.png",
+        "pages/05-decal-sticker.png",
+        "pages/06-tshirts.png",
+        "pages/07-elementor.png"
+      ],
+      "model": "fable"
+    }
+  ]
+}

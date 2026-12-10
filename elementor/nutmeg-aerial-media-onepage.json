@@ -1,0 +1,2872 @@
+{
+ "version": "0.4",
+ "title": "Nutmeg Aerial Media: One-page website",
+ "type": "page",
+ "content": [
+  {
+   "id": "830c7bb",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#16191C",
+    "padding": {
+     "unit": "px",
+     "top": "16",
+     "right": "24",
+     "bottom": "16",
+     "left": "24",
+     "isLinked": false
+    },
+    "sticky": "top",
+    "structure": "21",
+    "_title": "Header"
+   },
+   "elements": [
+    {
+     "id": "edb4505",
+     "elType": "column",
+     "settings": {
+      "_column_size": 30,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "33cef53",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://nutmegaerialmedia.com/wp-content/uploads/logo-horizontal-rev.svg",
+         "id": ""
+        },
+        "width": {
+         "unit": "px",
+         "size": 250,
+         "sizes": []
+        },
+        "align": "left"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "ee9c78a",
+     "elType": "column",
+     "settings": {
+      "_column_size": 70,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "8b1390c",
+       "elType": "widget",
+       "widgetType": "nav-menu",
+       "settings": {
+        "layout": "horizontal",
+        "align_items": "end",
+        "color_menu_item": "#FFFFFF"
+       },
+       "elements": []
+      },
+      {
+       "id": "2206936",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Request a quote",
+        "link": {
+         "url": "#quote",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "background_color": "#C4763E",
+        "button_text_color": "#16191C",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": true
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "18",
+         "right": "30",
+         "bottom": "18",
+         "left": "30",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "7a4984a",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://nutmegaerialmedia.com/wp-content/uploads/aerial-river.jpg",
+     "id": ""
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_overlay_background": "classic",
+    "background_overlay_color": "#16191C",
+    "background_overlay_opacity": {
+     "unit": "px",
+     "size": 0.62,
+     "sizes": []
+    },
+    "height": "min-height",
+    "custom_height": {
+     "unit": "px",
+     "size": 860,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "128",
+     "right": "24",
+     "bottom": "96",
+     "left": "24",
+     "isLinked": false
+    },
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "f7a6800",
+     "elType": "column",
+     "settings": {
+      "_column_size": 58,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "d1c7c61",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "DRONE PHOTOGRAPHY & VIDEO · WINDSOR, CT",
+        "header_size": "p",
+        "title_color": "#A9B3BB",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 2.6,
+         "sizes": []
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "0ce6dc8",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Connecticut, from above.",
+        "header_size": "h1",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 84,
+         "sizes": []
+        },
+        "typography_font_weight": "800",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.05,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 46,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "8163f4a",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Aerial photos and video that show the whole property: the home, the land and everything around it. For real estate, roof inspections, construction sites, golf courses and local businesses.</p>",
+        "text_color": "#E3E7EA",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 19,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "91b7a72",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Request a quote",
+        "link": {
+         "url": "#quote",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "background_color": "#C4763E",
+        "button_text_color": "#16191C",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": true
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "18",
+         "right": "30",
+         "bottom": "18",
+         "left": "30",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "fedcb6a",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "See recent work",
+        "link": {
+         "url": "#work",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "background_color": "rgba(255,255,255,0)",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": true
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "18",
+         "right": "30",
+         "bottom": "18",
+         "left": "30",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "2bf54b2",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "view": "inline",
+        "icon_list": [
+         {
+          "text": "FAA Part 107 certified",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "_id": "23b48da"
+         },
+         {
+          "text": "Fully insured",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "_id": "bf6bdd1"
+         },
+         {
+          "text": "Air + ground photography",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "_id": "5b72cf2"
+         }
+        ],
+        "icon_color": "#C4763E",
+        "text_color": "#FFFFFF",
+        "icon_typography_typography": "custom",
+        "icon_typography_font_family": "Inter",
+        "icon_typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_typography_font_weight": "500",
+        "icon_typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "0a7a2b7",
+     "elType": "column",
+     "settings": {
+      "_column_size": 42,
+      "_inline_size": null,
+      "background_background": "classic",
+      "background_color": "rgba(22,25,28,0.74)",
+      "padding": {
+       "unit": "px",
+       "top": "30",
+       "right": "30",
+       "bottom": "32",
+       "left": "30",
+       "isLinked": false
+      },
+      "border_radius": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "faad15e",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tell me about the shoot",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 25,
+         "sizes": []
+        },
+        "typography_font_weight": "800",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.05,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "3c43963",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>I reply within one business day.</p>",
+        "text_color": "#A9B3BB",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 14.5,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "3492c5d",
+       "elType": "widget",
+       "widgetType": "form",
+       "settings": {
+        "form_name": "Quote request",
+        "form_fields": [
+         {
+          "custom_id": "name",
+          "field_type": "text",
+          "field_label": "Name",
+          "placeholder": "",
+          "required": "true",
+          "width": "100",
+          "field_options": "",
+          "_id": "5239e5f"
+         },
+         {
+          "custom_id": "email_or_phone",
+          "field_type": "text",
+          "field_label": "Email or phone",
+          "placeholder": "",
+          "required": "true",
+          "width": "100",
+          "field_options": "",
+          "_id": "3254b3e"
+         },
+         {
+          "custom_id": "what_do_you_need_",
+          "field_type": "select",
+          "field_label": "What do you need?",
+          "placeholder": "",
+          "required": "",
+          "width": "100",
+          "field_options": "Real estate listing photos\nAerial video\nRoof or chimney inspection\nConstruction progress\nGolf course or resort\nGround photography\nSomething else",
+          "_id": "062a5c2"
+         }
+        ],
+        "button_text": "Get my quote",
+        "button_background_color": "#C4763E",
+        "button_text_color": "#16191C",
+        "submit_actions": [
+         "email"
+        ],
+        "email_to": "gerry@nutmegaerialmedia.com",
+        "email_subject": "New quote request from the website",
+        "success_message": "Thank you. I will be in touch within one business day."
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "03f9083",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#F7F8F9",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "76",
+     "right": "20",
+     "bottom": "76",
+     "left": "20",
+     "isLinked": false
+    },
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "_title": "Services"
+   },
+   "elements": [
+    {
+     "id": "3975027",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "c601442",
+       "elType": "widget",
+       "widgetType": "menu-anchor",
+       "settings": {
+        "anchor": "services"
+       },
+       "elements": []
+      },
+      {
+       "id": "ea3d520",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "SERVICES",
+        "header_size": "p",
+        "title_color": "#5A6670",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 2.6,
+         "sizes": []
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "5b0c71f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "One pilot for the shots you cannot get from the ground.",
+        "header_size": "h2",
+        "title_color": "#23272B",
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_font_weight": "800",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.05,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 32,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "037e6b5",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Clear pricing, careful flying and edited files you can use the day they arrive.</p>",
+        "text_color": "#5A6670",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "6820c3b",
+       "elType": "section",
+       "settings": {
+        "structure": "30"
+       },
+       "elements": [
+        {
+         "id": "b7055f1",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null,
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "30",
+           "bottom": "36",
+           "left": "30",
+           "isLinked": false
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": false
+          },
+          "margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "11",
+           "bottom": "22",
+           "left": "11",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "6132264",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-camera",
+             "library": "fa-solid"
+            },
+            "title_text": "Aerial Photography",
+            "description_text": "High-resolution stills of homes, land and landmarks, shot in the best light and edited to match.",
+            "position": "top",
+            "title_size": "h3",
+            "primary_color": "#23272B",
+            "text_align": "left"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "2b3b5bb",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null,
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "30",
+           "bottom": "36",
+           "left": "30",
+           "isLinked": false
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": false
+          },
+          "margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "11",
+           "bottom": "22",
+           "left": "11",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "7c01943",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-video",
+             "library": "fa-solid"
+            },
+            "title_text": "Aerial Video",
+            "description_text": "Smooth 4K clips for listings, websites and social media, delivered as ready-to-post edits.",
+            "position": "top",
+            "title_size": "h3",
+            "primary_color": "#23272B",
+            "text_align": "left"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "06615a2",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null,
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "30",
+           "bottom": "36",
+           "left": "30",
+           "isLinked": false
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": false
+          },
+          "margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "11",
+           "bottom": "22",
+           "left": "11",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "c517253",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-home",
+             "library": "fa-solid"
+            },
+            "title_text": "Real Estate Listings",
+            "description_text": "Aerial and ground photos in a single visit, so agents receive one complete, MLS-ready set.",
+            "position": "top",
+            "title_size": "h3",
+            "primary_color": "#23272B",
+            "text_align": "left"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "41248ca",
+       "elType": "section",
+       "settings": {
+        "structure": "30"
+       },
+       "elements": [
+        {
+         "id": "6404a69",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null,
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "30",
+           "bottom": "36",
+           "left": "30",
+           "isLinked": false
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": false
+          },
+          "margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "11",
+           "bottom": "22",
+           "left": "11",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "ea48c47",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-search",
+             "library": "fa-solid"
+            },
+            "title_text": "Roof & Chimney Inspections",
+            "description_text": "Close-up views of shingles, flashing and chimney caps. No ladder, no risk, no guesswork.",
+            "position": "top",
+            "title_size": "h3",
+            "primary_color": "#23272B",
+            "text_align": "left"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "e0d2852",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null,
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "30",
+           "bottom": "36",
+           "left": "30",
+           "isLinked": false
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": false
+          },
+          "margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "11",
+           "bottom": "22",
+           "left": "11",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "ea15bfb",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-hard-hat",
+             "library": "fa-solid"
+            },
+            "title_text": "Construction Progress",
+            "description_text": "The same flight path on every visit, so owners and contractors can watch the build move forward.",
+            "position": "top",
+            "title_size": "h3",
+            "primary_color": "#23272B",
+            "text_align": "left"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "0c2c3ec",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null,
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "padding": {
+           "unit": "px",
+           "top": "34",
+           "right": "30",
+           "bottom": "36",
+           "left": "30",
+           "isLinked": false
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": false
+          },
+          "margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "11",
+           "bottom": "22",
+           "left": "11",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "4b73e13",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-golf-ball",
+             "library": "fa-solid"
+            },
+            "title_text": "Golf Courses & Resorts",
+            "description_text": "Hole flyovers, course overviews and property tours that show guests the whole experience.",
+            "position": "top",
+            "title_size": "h3",
+            "primary_color": "#23272B",
+            "text_align": "left"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "e8c832e",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Need ground photos or retouching too? Property photos at eye level, sky replacement and colour correction are all part of the service.</p>",
+        "text_color": "#5A6670",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "021776e",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#23272B",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "76",
+     "right": "20",
+     "bottom": "76",
+     "left": "20",
+     "isLinked": false
+    },
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "_title": "Recent work"
+   },
+   "elements": [
+    {
+     "id": "adea0f1",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "673343e",
+       "elType": "widget",
+       "widgetType": "menu-anchor",
+       "settings": {
+        "anchor": "work"
+       },
+       "elements": []
+      },
+      {
+       "id": "c8642af",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "RECENT WORK",
+        "header_size": "p",
+        "title_color": "#A9B3BB",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 2.6,
+         "sizes": []
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "94ebd77",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "A different view of familiar places.",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_font_weight": "800",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.05,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 32,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d858b81",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>From shoreline marinas to Farmington Valley fairways, every flight is planned around the light and the story the property needs to tell.</p>",
+        "text_color": "#C3CAD0",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "640e989",
+       "elType": "section",
+       "settings": {
+        "structure": "30"
+       },
+       "elements": [
+        {
+         "id": "d602b37",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "30f1be5",
+           "elType": "widget",
+           "widgetType": "image-box",
+           "settings": {
+            "image": {
+             "url": "https://nutmegaerialmedia.com/wp-content/uploads/aerial-home.jpg",
+             "id": ""
+            },
+            "title_text": "Real estate",
+            "description_text": "Simsbury",
+            "title_size": "h3",
+            "title_color": "#FFFFFF",
+            "description_color": "#D5DADE"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "94e69b1",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "de0169f",
+           "elType": "widget",
+           "widgetType": "image-box",
+           "settings": {
+            "image": {
+             "url": "https://nutmegaerialmedia.com/wp-content/uploads/aerial-golf.jpg",
+             "id": ""
+            },
+            "title_text": "Golf course",
+            "description_text": "Farmington Valley",
+            "title_size": "h3",
+            "title_color": "#FFFFFF",
+            "description_color": "#D5DADE"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "0d898b0",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "c94d5e9",
+           "elType": "widget",
+           "widgetType": "image-box",
+           "settings": {
+            "image": {
+             "url": "https://nutmegaerialmedia.com/wp-content/uploads/aerial-shore.jpg",
+             "id": ""
+            },
+            "title_text": "Shoreline",
+            "description_text": "Old Saybrook",
+            "title_size": "h3",
+            "title_color": "#FFFFFF",
+            "description_color": "#D5DADE"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "be6517b",
+       "elType": "section",
+       "settings": {
+        "structure": "30"
+       },
+       "elements": [
+        {
+         "id": "d84d53b",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "e0acd10",
+           "elType": "widget",
+           "widgetType": "image-box",
+           "settings": {
+            "image": {
+             "url": "https://nutmegaerialmedia.com/wp-content/uploads/aerial-build.jpg",
+             "id": ""
+            },
+            "title_text": "Construction progress",
+            "description_text": "Hartford",
+            "title_size": "h3",
+            "title_color": "#FFFFFF",
+            "description_color": "#D5DADE"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "ff80ea7",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "626e700",
+           "elType": "widget",
+           "widgetType": "image-box",
+           "settings": {
+            "image": {
+             "url": "https://nutmegaerialmedia.com/wp-content/uploads/aerial-roof.jpg",
+             "id": ""
+            },
+            "title_text": "Roof inspection",
+            "description_text": "West Hartford",
+            "title_size": "h3",
+            "title_color": "#FFFFFF",
+            "description_color": "#D5DADE"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "07f486a",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "6c892d3",
+           "elType": "widget",
+           "widgetType": "image-box",
+           "settings": {
+            "image": {
+             "url": "https://nutmegaerialmedia.com/wp-content/uploads/aerial-river.jpg",
+             "id": ""
+            },
+            "title_text": "Fall foliage",
+            "description_text": "Connecticut River",
+            "title_size": "h3",
+            "title_color": "#FFFFFF",
+            "description_color": "#D5DADE"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "3e9f549",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#FFFFFF",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "76",
+     "right": "20",
+     "bottom": "76",
+     "left": "20",
+     "isLinked": false
+    },
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "_title": "Process"
+   },
+   "elements": [
+    {
+     "id": "a57f1a5",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "5ff496e",
+       "elType": "widget",
+       "widgetType": "menu-anchor",
+       "settings": {
+        "anchor": "process"
+       },
+       "elements": []
+      },
+      {
+       "id": "6074b2c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "HOW IT WORKS",
+        "header_size": "p",
+        "title_color": "#5A6670",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 2.6,
+         "sizes": []
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "9c243f0",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "From first call to final files.",
+        "header_size": "h2",
+        "title_color": "#23272B",
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_font_weight": "800",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.05,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 32,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "aad02a7",
+       "elType": "section",
+       "settings": {
+        "structure": "30"
+       },
+       "elements": [
+        {
+         "id": "9212497",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "90a058a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "01",
+            "header_size": "p",
+            "title_color": "#C4763E",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 2.6,
+             "sizes": []
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Archivo",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.1,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "0547180",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Tell me about the shoot",
+            "header_size": "h3",
+            "title_color": "#23272B",
+            "typography_typography": "custom",
+            "typography_font_family": "Archivo",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 23,
+             "sizes": []
+            },
+            "typography_font_weight": "800",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.05,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 21,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "f540f93",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Send the address, what the photos are for and when you need them. You get a clear quote, usually the same day.</p>",
+            "text_color": "#5A6670",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "935ae6f",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "2c52d3a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "02",
+            "header_size": "p",
+            "title_color": "#C4763E",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 2.6,
+             "sizes": []
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Archivo",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.1,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "4f597ef",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "I plan and fly",
+            "header_size": "h3",
+            "title_color": "#23272B",
+            "typography_typography": "custom",
+            "typography_font_family": "Archivo",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 23,
+             "sizes": []
+            },
+            "typography_font_weight": "800",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.05,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 21,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "6a12581",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>I check airspace, weather and the best light, then fly the property and shoot from the ground if you need it.</p>",
+            "text_color": "#5A6670",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "2c7967d",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33.33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "d11f54a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "03",
+            "header_size": "p",
+            "title_color": "#C4763E",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 2.6,
+             "sizes": []
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Archivo",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.1,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "e756dfa",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "You get edited files",
+            "header_size": "h3",
+            "title_color": "#23272B",
+            "typography_typography": "custom",
+            "typography_font_family": "Archivo",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 23,
+             "sizes": []
+            },
+            "typography_font_weight": "800",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.05,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 21,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "25cf204",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Colour-corrected photos and video arrive in an online gallery, ready for MLS, print, web and social media.</p>",
+            "text_color": "#5A6670",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f87f7db",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#EEF1F3",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "76",
+     "right": "20",
+     "bottom": "76",
+     "left": "20",
+     "isLinked": false
+    },
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "structure": "20",
+    "_title": "About"
+   },
+   "elements": [
+    {
+     "id": "c57ac3d",
+     "elType": "column",
+     "settings": {
+      "_column_size": 46,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "218ae3f",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://nutmegaerialmedia.com/wp-content/uploads/aerial-golf.jpg",
+         "id": ""
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d1b861b",
+     "elType": "column",
+     "settings": {
+      "_column_size": 54,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "97592d3",
+       "elType": "widget",
+       "widgetType": "menu-anchor",
+       "settings": {
+        "anchor": "about"
+       },
+       "elements": []
+      },
+      {
+       "id": "b7ed1d1",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "ABOUT",
+        "header_size": "p",
+        "title_color": "#5A6670",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 2.6,
+         "sizes": []
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "9908056",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Local pilot. Careful work.",
+        "header_size": "h2",
+        "title_color": "#23272B",
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_font_weight": "800",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.05,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 32,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "8c6cc79",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>I'm Gerry, the photographer and drone pilot behind Nutmeg Aerial Media. I started on the ground with a camera and took it to the air to show Connecticut properties the way they deserve to be seen: the whole lot, the setting and the neighbourhood around it.</p>",
+        "text_color": "#5A6670",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "7222a9f",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "view": "traditional",
+        "icon_list": [
+         {
+          "text": "FAA Part 107 certified remote pilot",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "_id": "d91dac5"
+         },
+         {
+          "text": "Fully insured for commercial flights",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "_id": "449b010"
+         },
+         {
+          "text": "Airspace and weather checked before every flight",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "_id": "4ea56b1"
+         },
+         {
+          "text": "Aerial and ground photography from one photographer",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "_id": "87c4067"
+         },
+         {
+          "text": "Edited, ready-to-use files instead of raw footage",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "_id": "46cc346"
+         }
+        ],
+        "icon_color": "#C4763E",
+        "text_color": "#23272B",
+        "icon_typography_typography": "custom",
+        "icon_typography_font_family": "Inter",
+        "icon_typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_typography_font_weight": "500",
+        "icon_typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "1ab0935",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#16191C",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "76",
+     "right": "20",
+     "bottom": "76",
+     "left": "20",
+     "isLinked": false
+    },
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "structure": "20",
+    "_title": "Service area"
+   },
+   "elements": [
+    {
+     "id": "e4ba762",
+     "elType": "column",
+     "settings": {
+      "_column_size": 46,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "03db37f",
+       "elType": "widget",
+       "widgetType": "menu-anchor",
+       "settings": {
+        "anchor": "area"
+       },
+       "elements": []
+      },
+      {
+       "id": "08ce852",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "SERVICE AREA",
+        "header_size": "p",
+        "title_color": "#A9B3BB",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 2.6,
+         "sizes": []
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "41150fb",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Based in Windsor. Flying all 169 towns.",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_font_weight": "800",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.05,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 32,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "bdabc95",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Most shoots are within an hour of Hartford, and travel anywhere in Connecticut is included in your quote, with no surprises.</p>",
+        "text_color": "#C3CAD0",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d5d39ff",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "view": "inline",
+        "icon_list": [
+         {
+          "text": "Greater Hartford",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "_id": "c5388df"
+         },
+         {
+          "text": "Farmington Valley",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "_id": "8f81fc9"
+         },
+         {
+          "text": "New Haven",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "_id": "87368a4"
+         },
+         {
+          "text": "The Shoreline",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "_id": "7c66cc8"
+         },
+         {
+          "text": "Litchfield Hills",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "_id": "72b0c26"
+         },
+         {
+          "text": "Fairfield County",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "_id": "7eae54e"
+         },
+         {
+          "text": "Eastern Connecticut",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "_id": "3b0a5ed"
+         }
+        ],
+        "icon_color": "#C4763E",
+        "text_color": "#E3E7EA",
+        "icon_typography_typography": "custom",
+        "icon_typography_font_family": "Inter",
+        "icon_typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_typography_font_weight": "500",
+        "icon_typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d4051be",
+     "elType": "column",
+     "settings": {
+      "_column_size": 54,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "e9e219b",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://nutmegaerialmedia.com/wp-content/uploads/connecticut-service-area.svg",
+         "id": ""
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "0aeb963",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#F7F8F9",
+    "padding": {
+     "unit": "px",
+     "top": "112",
+     "right": "24",
+     "bottom": "112",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "76",
+     "right": "20",
+     "bottom": "76",
+     "left": "20",
+     "isLinked": false
+    },
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "structure": "20",
+    "_title": "Quote request"
+   },
+   "elements": [
+    {
+     "id": "4d6842f",
+     "elType": "column",
+     "settings": {
+      "_column_size": 42,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "6eeed0d",
+       "elType": "widget",
+       "widgetType": "menu-anchor",
+       "settings": {
+        "anchor": "quote"
+       },
+       "elements": []
+      },
+      {
+       "id": "318242c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "REQUEST A QUOTE",
+        "header_size": "p",
+        "title_color": "#5A6670",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 2.6,
+         "sizes": []
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "48b4901",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tell me what you need photographed.",
+        "header_size": "h2",
+        "title_color": "#23272B",
+        "typography_typography": "custom",
+        "typography_font_family": "Archivo",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_font_weight": "800",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.05,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 32,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "2643cbd",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Share a few details and I will reply within one business day with a clear price. No obligation.</p>",
+        "text_color": "#5A6670",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "e4acb5f",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "view": "traditional",
+        "icon_list": [
+         {
+          "text": "Call or text: (860) 555-0142",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "c4fb44b"
+         },
+         {
+          "text": "gerry@nutmegaerialmedia.com",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "7fcdf9c"
+         },
+         {
+          "text": "Monday to Saturday, 8 am to 6 pm",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "706fac3"
+         }
+        ],
+        "icon_color": "#C4763E",
+        "text_color": "#23272B",
+        "icon_typography_typography": "custom",
+        "icon_typography_font_family": "Inter",
+        "icon_typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_typography_font_weight": "500",
+        "icon_typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "99a19a3",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Flights depend on the weather. Rescheduling is always free.</p>",
+        "text_color": "#5A6670",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 14.5,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "67ce5ff",
+     "elType": "column",
+     "settings": {
+      "_column_size": 58,
+      "_inline_size": null,
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "padding": {
+       "unit": "px",
+       "top": "20",
+       "right": "34",
+       "bottom": "36",
+       "left": "34",
+       "isLinked": false
+      },
+      "border_radius": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "136a24b",
+       "elType": "widget",
+       "widgetType": "form",
+       "settings": {
+        "form_name": "Quote request",
+        "form_fields": [
+         {
+          "custom_id": "name",
+          "field_type": "text",
+          "field_label": "Name",
+          "placeholder": "",
+          "required": "true",
+          "width": "50",
+          "field_options": "",
+          "_id": "08cfebe"
+         },
+         {
+          "custom_id": "email",
+          "field_type": "email",
+          "field_label": "Email",
+          "placeholder": "",
+          "required": "true",
+          "width": "50",
+          "field_options": "",
+          "_id": "a38e791"
+         },
+         {
+          "custom_id": "phone",
+          "field_type": "tel",
+          "field_label": "Phone",
+          "placeholder": "",
+          "required": "",
+          "width": "50",
+          "field_options": "",
+          "_id": "d2b449a"
+         },
+         {
+          "custom_id": "service",
+          "field_type": "select",
+          "field_label": "Service",
+          "placeholder": "",
+          "required": "",
+          "width": "50",
+          "field_options": "Real estate listing photos\nAerial video\nRoof or chimney inspection\nConstruction progress\nGolf course or resort\nGround photography\nSomething else",
+          "_id": "f10e9d2"
+         },
+         {
+          "custom_id": "property_address_or_town",
+          "field_type": "text",
+          "field_label": "Property address or town",
+          "placeholder": "",
+          "required": "",
+          "width": "50",
+          "field_options": "",
+          "_id": "195e3bf"
+         },
+         {
+          "custom_id": "preferred_date",
+          "field_type": "text",
+          "field_label": "Preferred date",
+          "placeholder": "",
+          "required": "",
+          "width": "50",
+          "field_options": "",
+          "_id": "1fde2d7"
+         },
+         {
+          "custom_id": "anything_else_i_should_know_",
+          "field_type": "textarea",
+          "field_label": "Anything else I should know?",
+          "placeholder": "",
+          "required": "",
+          "width": "100",
+          "field_options": "",
+          "_id": "c2747cd"
+         }
+        ],
+        "button_text": "Send my request",
+        "button_background_color": "#C4763E",
+        "button_text_color": "#16191C",
+        "submit_actions": [
+         "email"
+        ],
+        "email_to": "gerry@nutmegaerialmedia.com",
+        "email_subject": "New quote request from the website",
+        "success_message": "Thank you. I will be in touch within one business day."
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "44a76be",
+   "elType": "section",
+   "settings": {
+    "background_background": "classic",
+    "background_color": "#16191C",
+    "padding": {
+     "unit": "px",
+     "top": "72",
+     "right": "24",
+     "bottom": "40",
+     "left": "24",
+     "isLinked": false
+    },
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "structure": "30",
+    "_title": "Footer"
+   },
+   "elements": [
+    {
+     "id": "fd1a7cb",
+     "elType": "column",
+     "settings": {
+      "_column_size": 40,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "018f683",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://nutmegaerialmedia.com/wp-content/uploads/logo-horizontal-rev.svg",
+         "id": ""
+        },
+        "width": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "align": "left"
+       },
+       "elements": []
+      },
+      {
+       "id": "a83ed1f",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Connecticut, from above.</p>",
+        "text_color": "#C3CAD0",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 15.5,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "b0ffbc1",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "4fcaa77",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "view": "traditional",
+        "icon_list": [
+         {
+          "text": "Services",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "b0ac4aa"
+         },
+         {
+          "text": "Work",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "f065fa3"
+         },
+         {
+          "text": "Process",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "93d2d69"
+         },
+         {
+          "text": "About",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "515fa33"
+         },
+         {
+          "text": "Request a quote",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "2365892"
+         }
+        ],
+        "icon_color": "#C4763E",
+        "text_color": "#C3CAD0",
+        "icon_typography_typography": "custom",
+        "icon_typography_font_family": "Inter",
+        "icon_typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_typography_font_weight": "500",
+        "icon_typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "820070d",
+     "elType": "column",
+     "settings": {
+      "_column_size": 35,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "b2b90aa",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "view": "traditional",
+        "icon_list": [
+         {
+          "text": "(860) 555-0142",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "10d7e2c"
+         },
+         {
+          "text": "gerry@nutmegaerialmedia.com",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "098c96f"
+         },
+         {
+          "text": "Windsor, Connecticut",
+          "selected_icon": {
+           "value": "fas fa-angle-right",
+           "library": "fa-solid"
+          },
+          "_id": "cab60b6"
+         }
+        ],
+        "icon_color": "#C4763E",
+        "text_color": "#C3CAD0",
+        "icon_typography_typography": "custom",
+        "icon_typography_font_family": "Inter",
+        "icon_typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "icon_typography_font_weight": "500",
+        "icon_typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "72f5986",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>© Nutmeg Aerial Media. FAA Part 107 certified · Fully insured</p>",
+        "text_color": "#8D99A3",
+        "typography_typography": "custom",
+        "typography_font_family": "Inter",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 13.5,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "template": "elementor_canvas",
+  "post_title": "Home"
+ }
+}
